@@ -6,7 +6,7 @@ Supported bioZAP functions:
 
 **sin** - similar to freq
 
-**ls** < |-n> - list therapy script. -n switch show commands list with memory addresses
+**ls** \< |-n> - list therapy script. -n switch show commands list with memory addresses
 
 **mem** - save instructions to EEPROM memory. End memory mode by @.
 
@@ -20,7 +20,7 @@ Supported bioZAP functions:
 
 **bat** - Get battery voltage
 
-**cbat** <voltage> - Calibrate battery
+**cbat** \<voltage> - Calibrate battery
 
 **pbar** \<percent> \<left_time_sec>- Set therapy progress bar
 
