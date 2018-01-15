@@ -10,6 +10,6 @@ Supported bioZAP functions:
 
 **mem** - save instructions to EEPROM memory
 
-**rm **- remove sript therapy from EEPROM memory
+**rm** - remove sript therapy from EEPROM memory
 
 
