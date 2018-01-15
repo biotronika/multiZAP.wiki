@@ -12,9 +12,9 @@ Supported bioZAP functions:
 
 **rm** - remove script therapy from EEPROM memory
 
-**wait** <milliseconds> - wait 
+**wait** \<milliseconds> - wait 
 
-**beep** <milliseconds**> - Use signal
+**beep** \<milliseconds> - Use signal
 
 **off** - Turn off
 
