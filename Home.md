@@ -8,7 +8,7 @@ Supported bioZAP functions:
 
 **ls** < |-n> - list therapy script. -n switch show commands list with memory addresses
 
-**mem** - save instructions to EEPROM memory
+**mem** - save instructions to EEPROM memory. End memory mode by @.
 
 **rm** - remove script therapy from EEPROM memory
 
