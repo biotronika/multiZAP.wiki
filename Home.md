@@ -1,4 +1,4 @@
-Supported bioZAP functions:
+##Supported bioZAP functions:
 
 **freq** \<frequency> \<period>
 
