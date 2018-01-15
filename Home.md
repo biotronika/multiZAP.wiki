@@ -1,6 +1,6 @@
 Supported bioZAP functions:
 
-**freq** <frequency> <period>
+**freq** \<frequency> \<period>
 
 **rec** - similar to freq
 
