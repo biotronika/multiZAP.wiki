@@ -22,7 +22,7 @@ Supported bioZAP functions:
 
 **cbat** <voltage> - Calibrate battery
 
-**pbar** <percent> <left_time_sec>- Set therapy progress bar
+**pbar** \<percent> \<left_time_sec>- Set therapy progress bar
 
 
 
