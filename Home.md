@@ -8,7 +8,7 @@
 
 **ls** \< |-n> - list therapy script. -n switch shows commands list with memory addresses
 
-**mem** - save instructions to EEPROM memory. Return from memory mode by @.
+**mem** - save instructions to EEPROM memory. Return from memory mode by @
 
 **rm** - remove script therapy from EEPROM memory
 
