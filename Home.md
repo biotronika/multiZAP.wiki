@@ -6,7 +6,7 @@
 
 **sin** - similar to freq
 
-**ls** \< |-n> - list therapy script. -n switch show commands list with memory addresses
+**ls** \< |-n> - list therapy script. -n switch shows commands list with memory addresses
 
 **mem** - save instructions to EEPROM memory. End memory mode by @.
 
