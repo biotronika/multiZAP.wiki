@@ -24,7 +24,7 @@
 
 **pbar** \<percent> \<left_time_sec>- Setup program progress bar on LCD screen.
 
-VERSION: 2018-01-21
+### VERSION: 2018-01-21
 
 **:<label_number>** \<counter| > - Label number 1..9 and it's jump counter. Without counter is label with unlimited jumps
 
