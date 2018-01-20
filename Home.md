@@ -30,9 +30,9 @@
 
 **jump** \<label_number> - 1..9 number of label
 
-**vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4[V]
+**vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
 
-**vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8[V]
+**vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
 
 TODO: **scan**
 
