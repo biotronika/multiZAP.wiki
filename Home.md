@@ -20,9 +20,19 @@
 
 **bat** - Get battery voltage
 
-???**cbat** \<voltage> - Calibrate battery
+???**cbat** \<voltage> - Calibrate battery  - TO REMOVE
 
 **pbar** \<percent> \<left_time_sec>- Setup program progress bar on LCD screen.
 
+VERSION: 2018-01-21
 
+**:<label_number>** \<counter| > - Label with jump counter. Not counter means unlimited jumps
+
+**jump** \<label_number> - 1..9 number of label
+
+**vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4[V]
+
+**vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8[V]
+
+TODO: **scan**
 
