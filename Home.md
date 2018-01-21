@@ -30,9 +30,11 @@
 
 **jump** \<label_number> - 1..9 number of label
 
-**vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
+TODO: **vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
 
-**vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
+TODO: **vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
+
+TODO: **pin3** <0|1> - Change state of pin3
 
 TODO: **scan**
 
