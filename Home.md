@@ -1,20 +1,20 @@
 ## Supported bioZAP commands
 
-**freq** \<frequency> \<period>
+**freq** \<frequency> \<period_sec> - Generate signal eg. **freq 783** = 7.83Hz, **freq 100000** = 1kHz. Period in seconds 120 = 2min.
 
-**rec** - similar to freq
+**rec** - Similar to freq
 
-**sin** - similar to freq
+**sin** - Similar to freq
 
-**ls** \< |-n> - list therapy script. -n switch shows commands list with memory addresses
+**ls** \< |-n> - List therapy script. -n switch shows commands list with memory addresses
 
-**mem** - save instructions to EEPROM memory. Return from memory mode by @
+**mem** - Save instructions to EEPROM memory. Return from memory mode by @
 
-**rm** - remove script therapy from EEPROM memory
+**rm** - Remove script therapy from EEPROM memory
 
-**wait** \<milliseconds> - wait 
+**wait** \<milliseconds> - Wait milliseconds eg. **wait 1000** = 1s.
 
-**beep** \<milliseconds> - Use signal
+**beep** \<milliseconds> - Use signal.
 
 **off** - Turn off
 
@@ -29,6 +29,8 @@
 **:<label_number>** \<counter| > - Label number 1..9 and its jump counter. Label without counter supports unlimited jumps quantity.
 
 **jump** \<label_number> - 1..9 number of label
+
+### VERSION: 2018-01-28
 
 TODO: **vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
 
