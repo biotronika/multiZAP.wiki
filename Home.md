@@ -26,7 +26,7 @@
 
 ### VERSION: 2018-01-21
 
-**:<label_number>** \<counter| > - Label number 1..9 and it's jumps' counter. Label without counter supports unlimited jumps quantity.
+**:<label_number>** \<counter| > - Label number 1..9 and its jump counter. Label without counter supports unlimited jumps quantity.
 
 **jump** \<label_number> - 1..9 number of label
 
