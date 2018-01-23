@@ -14,7 +14,7 @@
 
 **wait** \<milliseconds> - Wait milliseconds eg. **wait 1000** = 1s.
 
-**beep** \<milliseconds> - Use signal.
+**beep** \<milliseconds> - Use voice signal.
 
 **off** - Turn off
 
