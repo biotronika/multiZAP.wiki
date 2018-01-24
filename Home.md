@@ -36,7 +36,11 @@ TODO: **vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
 
 TODO: **vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
 
-TODO: **pin3** <0|1> - Change state of pin3
+**pin3** < |0|1|in> - Change state or mode of soket pin3 0=off/out-mode (0V), 1=on/out-mode (5V), none=reverse state, in=change pin to input. See: jump3, njump3
+
+TODO: **jump3** \<label_number> - Jump to label when pin3 is in high state (5V). Label counter must be great then 0 or -1.
+
+TODO: **njump3** \<label_number> - Do not jump to label when pin3 is in high state (5V). Label counter must be great then 0 or -1.
 
 TODO: **scan**
 
