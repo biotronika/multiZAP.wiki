@@ -36,7 +36,7 @@ TODO: **vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
 
 TODO: **vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
 
-**pin3** <0|1|~> - Change state or mode of soket pin3 0=off/out-mode (0V), 1=on/out-mode (5V), ~=reverse state.
+**pin3** <0|1|~> - Change state of soket pin3 0=off (0V), 1=on (5V), ~=reverse state.
 
 TODO: **scan**
 
