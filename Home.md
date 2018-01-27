@@ -40,3 +40,11 @@ TODO: **vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
 
 TODO: **scan**
 
+TODO:
+1. Block number keys during script execution
+2. Selecting program number by writing two digits and confirmation by # key
+3. Support of vmin i vampl in script
+4. Change ~ sign into ! as revers in pin3
+5. Remove cbat function
+6. Battery voltage control during script execution
+7. High limit of freq time execution eg. 30min
