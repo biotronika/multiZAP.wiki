@@ -32,19 +32,19 @@
 
 ### VERSION: 2018-01-28
 
-TODO: **vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
+**vmin** \<50..400> - Calibrate vmin voltage: 0.5 - 4V
 
-TODO: **vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
+**vampl** \<100..800> - Calibrate pk-pk voltage: 1 - 8V
 
 **pin3** <0|1|~> - Change state of soket pin3 0=off (0V), 1=on (5V), ~=reverse state eg. pin3 ~
+
+## VERSION: 2018-02-11
 
 TODO: **scan**
 
 TODO:
 1. Block number keys during script execution
 2. Selecting program number by writing two digits and confirmation by # key
-3. Support of vmin i vampl in script
-4. Change ~ sign into ! as revers in pin3
 5. Remove cbat function
 6. Battery voltage control during script execution
 7. High limit of freq time execution eg. 30min
