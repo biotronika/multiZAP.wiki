@@ -38,7 +38,7 @@
 
 **pin3** <0|1|~> - Change state of soket pin3 0=off (0V), 1=on (5V), ~=reverse state eg. pin3 ~
 
-## VERSION: 2018-02-11
+### VERSION: 2018-02-11
 
 TODO: **scan**
 
