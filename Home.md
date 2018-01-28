@@ -20,8 +20,6 @@
 
 **bat** - Get battery voltage
 
-???**cbat** \<voltage> - Calibrate battery  - TO REMOVE
-
 **pbar** \<percent> \<left_time_sec>- Setup program progress bar on LCD screen.
 
 ### VERSION: 2018-01-21
