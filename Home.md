@@ -45,6 +45,4 @@ TODO: **scan**
 TODO:
 1. Block number keys during script execution
 2. Selecting program number by writing two digits and confirmation by # key
-5. Remove cbat function
-6. Battery voltage control during script execution
 7. High limit of freq time execution eg. 30min
