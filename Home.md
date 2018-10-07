@@ -36,9 +36,11 @@
 
 **pin3** <0|1|~> - Change state of soket pin3 0=off (0V), 1=on (5V), ~=reverse state eg. pin3 ~
 
-### VERSION: 2018-02-11
+### VERSION: 2018-10-08
 
-TODO: **scan**
+**out** <0|1|~> - Change state of out 0=off (0V), 1=on (12V), ~=reverse state eg. out ~
+
+### TODO: **scan**
 
 TODO:
 1. Block number keys during script execution
