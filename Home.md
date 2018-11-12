@@ -46,3 +46,5 @@ TODO:
 1. Block number keys during script execution
 2. Selecting program number by writing two digits and confirmation by # key
 7. High limit of freq time execution eg. 30min
+
+Script language manual: [bioZAP 2018-10-21 EN.pdf](https://biotronika.pl/sites/default/files/2018-10/bioZAP%202018-10-21%20EN_0.pdf)
